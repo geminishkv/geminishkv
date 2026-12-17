@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">AppSec &#38; DevSecOps Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 49, Total Commits  : 2963, Total PRs: 137, Total PRs Merged: 132, Merged PRs Percentage: 96.35, Total PRs Reviewed: 57, Total Issues: 0, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 48, Total Commits  : 2964, Total PRs: 137, Total PRs Merged: 132, Merged PRs Percentage: 96.35, Total PRs Reviewed: 52, Total Issues: 0, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.05508012656446;
+        stroke-dashoffset: 89.48310310292572;
       }
     }
   
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="stars"
-      >49</text>
+      >48</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -237,7 +237,7 @@
         x="219.01"
         y="12.5"
         data-testid="reviews"
-      >57</text>
+      >52</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
@@ -267,7 +267,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >8</text>
+      >5</text>
     </g>
   </g>
     </svg>

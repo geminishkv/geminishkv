@@ -134,7 +134,7 @@ flowchart LR
 | [course_labs](https://github.com/geminishkv/course_labs) | Lab exercises for AppSec, Risk Analysis, Security Champion courses: Toolchain, Orchestration, CI/CD, UML and more. | Python | — |
 | [sbom_genform](https://github.com/geminishkv/sbom_genform) | CLI tool for generating and formatting SBOM (CycloneDX / SPDX) with CI/CD pipeline integration. | Python | [3.4](https://scorecard.dev/viewer/?uri=github.com/geminishkv/sbom_genform) |
 | [semgrep_java_custom_ruleset](https://github.com/geminishkv/semgrep_java_custom_ruleset) | Custom Semgrep rules for Java based on OWASP TOP 10, wrapped in a Makefile for standalone execution. | Shell | — |
-| [geoip-tool](https://github.com/geminishkv/geoip-tool) | GeoIP-lookup mini-utility from the terminal and a Burp Suite plugin. Works via curl + jq without API keys. | Shell | [4.7](https://scorecard.dev/viewer/?uri=github.com/geminishkv/geoip-tool) |
+| [geoip-tool](https://github.com/geminishkv/geoip-tool) | GeoIP-lookup mini-utility from the terminal and a Burp Suite plugin. Works via curl + jq without API keys. | Shell | [4.4](https://scorecard.dev/viewer/?uri=github.com/geminishkv/geoip-tool) |
 <!-- PROJECTS-END -->
 
 Packages: [GitHub](https://github.com/geminishkv?tab=packages) · [Docker Hub](https://hub.docker.com/u/geminishkvdev) · [PyPI](https://pypi.org/user/geminishkv)
